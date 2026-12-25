@@ -1,5 +1,7 @@
 # SNHP — negotiation rules your AI can't break
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-ryuxik-snhp-b46b668f/badge.svg)](https://www.tensorblock.co/mcp/servers/github-ryuxik-snhp-b46b668f)
+
 Describe your offer in plain words. SNHP turns it into negotiation rules — your floor, what you'd trade a discount
 for, what's never on the table — and drafts every reply to buyers, and to their AI buying agents, inside those rules.
 The SNHP engine decides each offer, a small language model only reads and writes, and every offer is checked in code
